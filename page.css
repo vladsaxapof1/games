@@ -49,10 +49,18 @@ article + article .short { margin-top: 0; }
 .box .short h2 { position: absolute; top: -8px; left: -16px; right: -16px; margin: 0; padding: 10px 20px 11px; background: #2a66d9; border: 4px solid #1f4fa8; color: #fff; border-radius: 14px; font-size: 22px; }
 .box .short li { margin: 0; padding: 8px 0; }
 
+.coupon { color: #14263b; }
+.coupon .short { background: #fbf4df; border: 3px solid #14263b; border-radius: 10px; padding: 0 30px 22px; }
+.coupon .short h2 { margin: 0 -30px 14px; padding: 13px 20px 12px; background: #e9ab2c; border-bottom: 3px dashed #14263b; border-radius: 7px 7px 0 0; font-size: 22px; line-height: 28px; }
+.coupon .short::before, .coupon .short::after { content: ""; position: absolute; top: 40px; width: 28px; height: 28px; background: #fff; border: 3px solid #14263b; border-radius: 50%; }
+.coupon .short::before { left: -17px; clip-path: inset(0 0 0 50%); }
+.coupon .short::after { right: -17px; clip-path: inset(0 50% 0 0); }
+.coupon .short li { margin: 0; padding: 8px 0; }
+
 .list main { padding-top: 40px; }
 .list section { display: flex; gap: 20px; align-items: center; margin: 24px 0; }
 .list section img { border-radius: 22px; }
 .list h2 { margin: 0 0 4px; }
 .list section p { margin: 0; }
 
-@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short { margin-top: 20px; } }
+@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short, .coupon .short { margin-top: 20px; } }
