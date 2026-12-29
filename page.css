@@ -57,10 +57,54 @@ article + article .short { margin-top: 0; }
 .coupon .short::after { right: -17px; clip-path: inset(0 50% 0 0); }
 .coupon .short li { margin: 0; padding: 8px 0; }
 
+/* A route board behind the windscreen. */
+.route { color: #1c1a35; }
+.route .short { background: #fffdf8; border: 4px solid #1c1a35; border-radius: 6px; padding: 0 28px 22px; box-shadow: 8px 8px 0 #ffc42e; }
+.route .short h2 { margin: 0 -28px 14px; padding: 12px 28px 13px; background: #1c1a35; color: #fff; font-size: 22px; font-style: italic; text-align: left; }
+.route .short li { margin: 0; padding: 9px 0; border-bottom: 2px solid #ece7dc; }
+.route .short li:last-child { border: 0; }
+
+/* A bubble with a smaller one on its side. */
+.pond { color: #0f3550; }
+.pond .short { background: #e4f7fb; border: 4px solid #1b7fa6; border-radius: 44px; padding: 26px 36px 28px; box-shadow: inset 0 10px 0 #fff; }
+.pond .short::before, .pond .short::after { content: ""; position: absolute; border: 4px solid #1b7fa6; border-radius: 50%; background: #e4f7fb; }
+.pond .short::before { width: 40px; height: 40px; right: 26px; top: -30px; }
+.pond .short::after { width: 20px; height: 20px; right: 2px; top: -48px; }
+.pond .short li { margin: 0; padding: 8px 0; }
+
+/* A complaint pinned up by the lift. */
+.lift { color: #2c1f3d; }
+.lift .short { background: #fff3c4; border: 4px solid #2c1f3d; border-radius: 4px 4px 4px 34px; padding: 34px 30px 24px; transform: rotate(-.6deg); box-shadow: 6px 7px 0 #2c1f3d33; }
+.lift .short::before { content: ""; position: absolute; left: 50%; top: -14px; width: 28px; height: 28px; margin-left: -14px; background: #e8432e; border: 4px solid #2c1f3d; border-radius: 50%; }
+.lift .short li { margin: 0; padding: 8px 0; }
+
+/* Snow lies on the upper edge. */
+.ice { color: #0f3146; }
+.ice .short { background: #eaf6fd; border: 4px solid #0f3146; border-radius: 26px; padding: 40px 30px 22px; }
+.ice .short::before { content: ""; position: absolute; left: -10px; right: -10px; top: -16px; height: 34px; background: #fff; border: 4px solid #0f3146; border-radius: 20px 24px 22px 18px; }
+.ice .short li { margin: 0; padding: 8px 0; }
+
+/* The rim of a painted plate. */
+.plate { color: #14235f; }
+.plate .short { background: #fff; border: 5px solid #1f3fae; border-radius: 30px; padding: 34px 38px 32px; box-shadow: inset 0 0 0 7px #fff, inset 0 0 0 9px #e7a83a; }
+.plate .short::before { content: ""; position: absolute; inset: 17px; border: 6px dotted #a9baf0; border-radius: 16px; pointer-events: none; }
+.plate .short li { margin: 0; padding: 8px 6px; }
+
+/* A panel of the comic page. */
+.comic { color: #1b1437; }
+.comic .short { background: #fffdf5; border: 5px solid #1b1437; padding: 0 28px 20px; box-shadow: 9px 9px 0 #2fc7ba; }
+.comic .short h2 { display: inline-block; margin: -20px 0 12px -44px; padding: 8px 22px 9px; background: #ffe14a; border: 5px solid #1b1437; font-size: 22px; transform: rotate(-2deg); }
+.comic .short li { margin: 0; padding: 8px 0; }
+
+/* A frame made of whole pixels. */
+.pixel { color: #2a1e36; }
+.pixel .short { background: #f6e7c4; border: 6px solid #2a1e36; padding: 24px 28px; clip-path: polygon(0 12px, 6px 12px, 6px 6px, 12px 6px, 12px 0, calc(100% - 12px) 0, calc(100% - 12px) 6px, calc(100% - 6px) 6px, calc(100% - 6px) 12px, 100% 12px, 100% calc(100% - 12px), calc(100% - 6px) calc(100% - 12px), calc(100% - 6px) calc(100% - 6px), calc(100% - 12px) calc(100% - 6px), calc(100% - 12px) 100%, 12px 100%, 12px calc(100% - 6px), 6px calc(100% - 6px), 6px calc(100% - 12px), 0 calc(100% - 12px)); box-shadow: inset 0 6px 0 #fff8e2, inset 0 -6px 0 #d9b67a; }
+.pixel .short li { margin: 0; padding: 8px 0; }
+
 .list main { padding-top: 40px; }
 .list section { display: flex; gap: 20px; align-items: center; margin: 24px 0; }
 .list section img { border-radius: 22px; }
 .list h2 { margin: 0 0 4px; }
 .list section p { margin: 0; }
 
-@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short, .coupon .short { margin-top: 20px; } }
+@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short, .coupon .short, .route .short, .lift .short, .ice .short, .plate .short, .comic .short, .pixel .short { margin-top: 24px; } .pond .short { margin-top: 56px; } }
