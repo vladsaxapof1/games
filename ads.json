@@ -1,0 +1,92 @@
+{
+  "?": [
+    "Реклама во всех играх. Меняй числа, true (включено) и false (выключено), остальное не трогай. Игры увидят правку при следующем запуске, обычно в течение 10 минут.",
+    "all: общие рубильники на все игры сразу.",
+    "video: ролик за награду по кнопке. from: сколько уровней пройти до первого предложения. day: роликов в день на всю игру. places: роликов в день на каждую кнопку, 0 убирает кнопку.",
+    "full: полноэкранная после победы, по пути на следующий уровень. from: сколько уровней пройти до первой. every: после скольких побед подряд. minutes: пауза в минутах после любой другой рекламы. day: не больше стольких в день.",
+    "banner: полоска внизу меню и итогов, во время игры её нет. from: сколько уровней пройти до первой.",
+    "v: номер правки, виден в статистике. Меняй при каждой правке."
+  ],
+  "v": "1",
+  "all": { "video": true, "full": true, "banner": true },
+  "games": {
+    "schet-za-ushcherb": {
+      "name": "Счёт за ущерб",
+      "video": { "on": true, "from": 3, "day": 16, "places": { "push": 6, "boss": 4, "double": 8, "upgrade": 5, "throw": 5, "daily": 1, "parcel": 3, "rent": 2, "boost": 3, "turbo": 1 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "gde-vtoroy": {
+      "name": "Где второй?",
+      "video": { "on": true, "from": 3, "day": 14, "places": { "revive": 6, "double": 8, "basket": 3 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "chayki": {
+      "name": "Чайки и чебуреки",
+      "video": { "on": true, "from": 3, "day": 14, "places": { "revive": 6, "double": 8, "parcel": 3 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "paket": {
+      "name": "Пакет с пакетами",
+      "video": { "on": true, "from": 3, "day": 18, "places": { "shelf": 8, "second": 4, "vac": 6, "coins": 4, "guests": 4 } },
+      "full": { "on": true, "from": 6, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "marshrutka": {
+      "name": "Маршрутка",
+      "video": { "on": true, "from": 3, "day": 10, "places": { "repair": 5, "double": 6 } },
+      "full": { "on": true, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "malek": {
+      "name": "Малёк",
+      "video": { "on": true, "from": 3, "day": 11, "places": { "again": 6, "double": 6, "gift": 1 } },
+      "full": { "on": true, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "sosedi": {
+      "name": "Тапком в потолок",
+      "video": { "on": true, "from": 3, "day": 11, "places": { "again": 6, "double": 6, "gift": 1 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "led": {
+      "name": "Колем лёд",
+      "video": { "on": true, "from": 6, "day": 11, "places": { "again": 5, "double": 5, "crop": 1 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "garantiya": {
+      "name": "Гарантия кончилась",
+      "video": { "on": true, "from": 3, "day": 12, "places": { "again": 6, "double": 6 } },
+      "full": { "on": true, "from": 6, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "uzor": {
+      "name": "Узорный занос",
+      "video": { "on": true, "from": 3, "day": 11, "places": { "again": 6, "double": 6, "gift": 2 } },
+      "full": { "on": true, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "babulya": {
+      "name": "Бабуля, держись!",
+      "video": { "on": true, "from": 3, "day": 9, "places": { "double": 8, "gift": 1 } },
+      "full": { "on": true, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "otryad": {
+      "name": "Крути отряд",
+      "video": { "on": true, "from": 5, "day": 10, "places": { "again": 5, "double": 5 } },
+      "full": { "on": false, "from": 7, "every": 3, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 7 }
+    },
+    "chvak": {
+      "name": "Чвак",
+      "video": { "on": true, "from": 2, "day": 6, "places": { "double": 3, "shop": 3, "help": 2 } },
+      "full": { "on": false, "from": 1, "every": 1, "minutes": 5, "day": 20 },
+      "banner": { "on": false, "from": 1 }
+    }
+  }
+}
