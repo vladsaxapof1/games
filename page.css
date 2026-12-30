@@ -101,10 +101,16 @@ article + article .short { margin-top: 0; }
 .pixel .short { background: #f6e7c4; border: 6px solid #2a1e36; padding: 24px 28px; clip-path: polygon(0 12px, 6px 12px, 6px 6px, 12px 6px, 12px 0, calc(100% - 12px) 0, calc(100% - 12px) 6px, calc(100% - 6px) 6px, calc(100% - 6px) 12px, 100% 12px, 100% calc(100% - 12px), calc(100% - 6px) calc(100% - 12px), calc(100% - 6px) calc(100% - 6px), calc(100% - 12px) calc(100% - 6px), calc(100% - 12px) 100%, 12px 100%, 12px calc(100% - 6px), 6px calc(100% - 6px), 6px calc(100% - 12px), 0 calc(100% - 12px)); box-shadow: inset 0 6px 0 #fff8e2, inset 0 -6px 0 #d9b67a; }
 .pixel .short li { margin: 0; padding: 8px 0; }
 
+/* Paint runs down from the upper edge. */
+.splat { color: #17193b; }
+.splat .short { background: #fffbed; border: 5px solid #17193b; padding: 78px 30px 22px; }
+.splat .short::before { content: ""; position: absolute; left: -5px; right: -5px; top: -5px; height: 74px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 74'%3E%3Cpath fill='%231f5bff' stroke='%2317193b' stroke-width='5' stroke-linejoin='round' d='M-10-10H350V28Q330 27 322 32V48A13 13 0 0 1 296 48V32Q284 22 274 32V38A17 17 0 0 1 240 38V32Q230 22 220 32V56A14 14 0 0 1 192 56V32Q180 22 168 32V40A11 11 0 0 1 146 40V32Q134 22 122 32V52A17 17 0 0 1 88 52V32Q78 22 66 32V37A12 12 0 0 1 42 37V32Q34 22 26 32V56A11 11 0 0 1 4 56V32Q2 29 -10 28Z'/%3E%3C/svg%3E") 0 0 / 340px 74px repeat-x; }
+.splat .short li { margin: 0; padding: 8px 0; }
+
 .list main { padding-top: 40px; }
 .list section { display: flex; gap: 20px; align-items: center; margin: 24px 0; }
 .list section img { border-radius: 22px; }
 .list h2 { margin: 0 0 4px; }
 .list section p { margin: 0; }
 
-@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short, .coupon .short, .route .short, .lift .short, .ice .short, .plate .short, .comic .short, .pixel .short { margin-top: 24px; } .pond .short { margin-top: 56px; } }
+@media (max-width: 600px) { .bill .short { margin-top: -12px; } .sock .short { margin-top: 8px; } .stall .short, .box .short, .coupon .short, .route .short, .lift .short, .ice .short, .plate .short, .comic .short, .pixel .short, .splat .short { margin-top: 24px; } .pond .short { margin-top: 56px; } }
